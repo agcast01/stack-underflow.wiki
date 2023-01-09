@@ -4,4 +4,10 @@
 
 ## DB Schema
 
+## Feature List
+
+## Frontend Routes
+
 ## Redux State
+
+## User Stories
