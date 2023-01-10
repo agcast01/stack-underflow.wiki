@@ -7,23 +7,23 @@
 * first name - String, not-nullable
 * last name - String, not-nullable
 * hashed password - String, not-nullable
-* rel - questions
-* rel - answers
-* rel - upvotes
-* rel - downvotes
+  * rel - questions
+  * rel - answers
+  * rel - upvotes
+  * rel - downvotes
 
 ## Question
 * id
 * question
 * userId - Integer, foreign key -> User[questions]
-* rel - answers
+  * rel - answers
 
 ## Answer
 * id - Integer, primary key
 * userId - Integer, foreign key -> User[answers]
 * questionId - Integer, foreign key -> Question[answers]
-* rel - upvotes
-* rel - downvotes
+  * rel - upvotes
+  * rel - downvotes
 
 ## Upvote - Many-to-Many
 * userId - Integer, foreign key -> User[upvotes]
