@@ -25,12 +25,12 @@
 * rel - upvotes
 * rel - downvotes
 
-## Upvote
+## Upvote - Many-to-Many
 * id - Integer, primary key
 * userId - Integer, foreign key -> User[upvotes]
 * answerId - Integer, foreign key -> Answer[upvotes]
 
-## Downvote
+## Downvote - Many-to-Many
 * id - Integer, primary key
 * userId - Integer, foreign key -> User[downvotes]
 * answerId - Integer, foreign key -> Answer[downvotes]
