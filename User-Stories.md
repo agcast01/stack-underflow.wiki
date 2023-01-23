@@ -35,60 +35,58 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
+    * I can log out of my account and be redirected to the splash page.
 
 
-## Questions
+## Sell
 
-### Ask Question
-* As a logged in user, I want to be able to post new Questions.
-  * When I'm on the '/new_question' page:
-    * I can write and submit a new question.
-      * So that I can find help for my coding problems.
+### Sell an Item
+* As a logged in user, I want to be able to put creations up for sale.
+  * When I'm on the '/sell' page:
+    * I can put Items I've made up for sale.
 
-### Viewing Questions
-* As any user, I want to be able to view questions
-  * When I'm on the '/questions' page:
-    *I can view the ___ most recently posted questions.
-      * So that I can read and interact with the questions of fellow developers
+### Viewing Items for Sale
+* As any user, I want to be able to view items
+  * When I'm on the '/' page:
+    *I can view items that other users have put up for sale.
+      * So that I can browse and find items that I like.
 
-* As any user, I want to be able to view a specific question and its assosciated answers and upvotes/downvotes.
-  * When I'm on the '/questions/:id' page:
-    * I can view the content of the question, as well as the assosciated answers and upvotes/downvotes.
-      * So that I can read and interact with the questions of my fellow developers, and add my own answers to the question in the answers
+* As any user, I want to be able to view a specific item with its price and associated media.
+  * When I'm on the '/items/:id' page:
+    * I can view the item, its price, the user selling it, and associated media.
+      * So that I can have a more detailed look at the item and its creator.
 
-### Updating Questions
+### Updating Items
 
-* As a logged in user, I want to be able to edit my questions by clicking an edit button assosciated with my question anywhere my question appears.
-  * When I'm on the '/questions', '/questions/:id' or '/users/:id/questions' pages:
-    * I can click "Edit" to make permanent changes to questions I have posted.
-      * So that I can fix any errors I make in my question
+* As a logged in user, I want to be able to edit my items by clicking an edit button on the item's page.
+  * When I'm on the '/items/:id' or '/users/:id/items' pages:
+    * I can click "Edit" to make changes to items I am selling.
+      * So that I can keep my listing information up to date or fix mistakes.
 
-### Deleting Questions
+### Deleting an Item
 
-* As a logged in user, I want to be able to delete my questions by clicking a delete button associated with my question anywhere my question appears.
-  * When I'm on the '/questions', '/questions/:id' or '/users/:id/questions' pages:
-    * I can click "Delete" to permanently delte a question I have posted.
-      * So that when I realize my question was bad, I can easily remove it.
+* As a logged in user, I want to be able to delete my items by clicking a delete button associated with my item.
+  * When I'm on the, '/items/:id' page:
+    * I can click "Delete" to permanently delete an item I have put up for sale.
+      * So when I run out of stock or choose to stop selling the item, I can remove it from sale.
 
-## Answers
-### Answer Question
-* As a logged in user, I want to be able to post new answers.
-  * When I'm on the '/new_answer' page:
-    * I can write and submit a new answer.
-      * So that I can answer somebody's coding question.
+## Cart
+### Add Item to Cart
+* As a logged in user, I want to be able to add items to my cart.
+  * When I'm on the '/items/:id' page:
+    * I can click "Add to Cart" to add an item to my shopping cart.
+      * So that I can have the item ready for purchase when I am ready.
 
-### Updating Answers
+### View cart
 
-* As a logged in user, I want to be able to edit my answers by clicking an edit button assosciated with my answer anywhere my answer appears.
-  * When I'm on the '/questions/:id' or '/users/:id/answers' pages:
-    * I can click "Edit" to make permanent changes to answers I have posted.
-      * So that I can fix any errors I make in my answer
+* As a logged in user, I want to be able to see items in my cart.
+  * When I'm on the '/my-cart' page:
+    * I can see the items added to my cart in a list with the total price of all items displayed.
+      * So that I can see all that I intend to buy and the total cost of the purchase
 
-### Deleting Answers
+### Deleting items from my Cart
 
-* As a logged in user, I want to be able to delete my answers by clicking a delete button associated with my answer anywhere my answer appears.
-  * When I'm on the '/questions/:id' or '/users/:id/answers' pages:
-    * I can click "Delete" to permanently delte am answer I have posted.
-      * So that when I realize my answer was bad, I can easily remove it.
+* As a logged in user, I want to be able to delete items from my cart by clicking a delete button next to the item.
+  * When I'm on the '/my-cart' page:
+    * I can click "Remove" to remove an item from my cart.
+      * So that I can remove items I no longer wish to buy.
